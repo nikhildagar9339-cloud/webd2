@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - QuickBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR (same on every page) -->
+  <header>
+    <h1 class="logo">🍔 QuickBite</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" id="login-link">Login</a>
+      <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- PAGE START -->
+  <section class="page-banner"><h2>Our Menu</h2><p>Choose your favourite food</p></section>
+
+  <section class="section grey">
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterMenu('all', this)">All</button>
+      <button class="filter-btn" onclick="filterMenu('fastfood', this)">Fast Food</button>
+      <button class="filter-btn" onclick="filterMenu('indian', this)">Indian</button>
+      <button class="filter-btn" onclick="filterMenu('drinks', this)">Drinks</button>
+    </div>
+    <!-- Menu items are created by script.js -->
+    <div class="menu-grid" id="menu-grid"></div>
+  </section>
+
+  <!-- PAGE END -->
+
+  <footer>
+    <p>© 2026 QuickBite Food Delivery | Made with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

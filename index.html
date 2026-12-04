@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - QuickBite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAVBAR (same on every page) -->
+  <header>
+    <h1 class="logo">🍔 QuickBite</h1>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="login.html" id="login-link">Login</a>
+      <a href="cart.html" class="cart-link">🛒 Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- PAGE START -->
+  <section class="hero">
+    <h2>Hungry? We deliver in 30 minutes!</h2>
+    <p>Fresh, hot and tasty food at your doorstep.</p>
+    <a href="menu.html" class="btn">Order Now</a>
+  </section>
+
+  <section class="section">
+    <h2>Popular Dishes</h2>
+    <div class="menu-grid" id="popular-grid"></div>
+    <a href="menu.html" class="btn">See Full Menu</a>
+  </section>
+
+  <section class="cta">
+    <h2>Free delivery on your first order! 🎉</h2>
+    <a href="login.html" class="btn btn-white">Login &amp; Start Ordering</a>
+  </section>
+
+  <!-- PAGE END -->
+
+  <footer>
+    <p>© 2026 QuickBite Food Delivery | Made with HTML, CSS &amp; JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
